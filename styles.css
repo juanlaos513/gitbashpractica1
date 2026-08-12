@@ -1,0 +1,53 @@
+.pie-pagina {
+  /* Degradado: inicia negro abajo y sube hacia darkblue */
+  background: linear-gradient(to top, #000000, darkblue); 
+  color: #ffffff;
+  padding: 40px 20px 20px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-contenido {
+  display: flex;
+  justify-content: space-around; /* Distribuye las secciones con espacio */
+  flex-wrap: wrap;               /* Permite que se adapte si la pantalla es chica */
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 20px;
+}
+
+.footer-seccion h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+  padding-bottom: 5px;
+}
+
+.footer-seccion ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-seccion ul li {
+  margin-bottom: 8px;
+}
+
+.footer-seccion a {
+  color: #dddddd;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+/* Efecto al pasar el mouse por encima de los enlaces */
+.footer-seccion a:hover {
+  color: #3498db; 
+}
+
+.footer-derechos {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 14px;
+  color: #aaaaaa;
+}
